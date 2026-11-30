@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,riamoneytransfer.com
+  - DOMAIN-KEYWORD,riamoneytransfer
   - DOMAIN-SUFFIX,uphold.com
   - DOMAIN-KEYWORD,uphold
   - DOMAIN-SUFFIX,taptapsend.com
