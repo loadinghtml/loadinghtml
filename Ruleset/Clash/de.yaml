@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,paysafecard.com
+  - DOMAIN-KEYWORD,paysafecard
   - DOMAIN-SUFFIX,pulsar.money
   - DOMAIN-KEYWORD,pulsar
   - DOMAIN-SUFFIX,kastapi.com
