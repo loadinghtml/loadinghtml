@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,lazada.com.my
+  - DOMAIN-KEYWORD,lazada
   - DOMAIN-SUFFIX,seagm.com
   - DOMAIN-KEYWORD,seagm
   - DOMAIN-KEYWORD,maybank2u
