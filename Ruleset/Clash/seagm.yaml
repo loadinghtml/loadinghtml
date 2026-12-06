@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,tnggo.com
+  - DOMAIN-KEYWORD,tnggo
   - DOMAIN-SUFFIX,lazada.com.my
   - DOMAIN-KEYWORD,lazada
   - DOMAIN-SUFFIX,seagm.com
