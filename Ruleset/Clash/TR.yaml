@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,kliq.com.tr
+  - DOMAIN-KEYWORD,kliq
   - DOMAIN-SUFFIX,papara.com
   - DOMAIN-KEYWORD,papara
   - DOMAIN-SUFFIX,ozan.com
