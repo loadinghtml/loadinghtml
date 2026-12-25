@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,u.com.my
+  - DOMAIN-KEYWORD,umobile
   - DOMAIN-SUFFIX,tnggo.com
   - DOMAIN-KEYWORD,tnggo
   - DOMAIN-SUFFIX,lazada.com.my
