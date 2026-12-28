@@ -1,5 +1,8 @@
 payload:
   - DOMAIN-KEYWORD,bitunix
+  - DOMAIN-SUFFIX,kolo.xyz
+  - DOMAIN-SUFFIX,kolo.in
+  - DOMAIN-KEYWORD,kolo
   - DOMAIN-SUFFIX,ypt.com
   - DOMAIN-KEYWORD,ypt
   - DOMAIN-SUFFIX,simple.app
